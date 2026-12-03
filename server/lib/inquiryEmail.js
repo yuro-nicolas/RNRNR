@@ -11,7 +11,7 @@
    account, so INQUIRY_ALERT_EMAIL must be that address until a domain is verified.
 ---------------------------------------------------------- */
 const RESEND_URL = "https://api.resend.com/emails";
-const DEFAULT_FROM = "RNRNR <onboarding@resend.dev>";
+const DEFAULT_FROM = "Aslam King <onboarding@resend.dev>";
 const TIMEOUT_MS = 10000;
 
 // Everything a visitor typed goes through this before it's put in the
