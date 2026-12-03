@@ -42,3 +42,6 @@ html { scroll-padding-top: 90px; }
 .site a[style*="background:#D4A62A"]:hover, .site button[style*="background:#D4A62A"]:hover:not(:disabled) {
   background: #111111 !important; color: #FFFFFF !important;
 }
+
+/* Text for screen readers only */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
