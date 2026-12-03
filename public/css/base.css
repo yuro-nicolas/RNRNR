@@ -25,3 +25,20 @@ select:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Top bar stays in view while scrolling */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: #FFFFFF; border-bottom: 1px solid #E2E0DC;
+}
+html { scroll-padding-top: 90px; }
+
+/* Hover effects (public pages) */
+.site-header nav a { border-bottom: 2px solid transparent; transition: border-color .2s, color .2s; }
+.site-header nav a:hover { border-bottom-color: #D4A62A; color: #8A6511 !important; }
+.site-header > div > a { transition: opacity .2s, transform .2s; }
+.site-header > div > a:hover { opacity: .8; transform: scale(1.04); }
+.site a[style*="background:#D4A62A"], .site button[style*="background:#D4A62A"] { transition: background-color .2s, color .2s; }
+.site a[style*="background:#D4A62A"]:hover, .site button[style*="background:#D4A62A"]:hover:not(:disabled) {
+  background: #111111 !important; color: #FFFFFF !important;
+}
