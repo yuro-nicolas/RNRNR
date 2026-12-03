@@ -47,9 +47,9 @@ a{color:#8A6511}a:hover{color:#111111}
 <div style="flex:1 1 380px;min-width:0;aspect-ratio:1/1;max-height:560px;background:#F3F1EE;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 120 300" width="110" height="275" role="img" aria-label="Vinegar bottle illustration"><rect x="46" y="4" width="28" height="30" rx="3" fill="#111111"/><path d="M48 34h24v40c0 14 28 26 28 56v150c0 10-8 16-16 16H36c-8 0-16-6-16-16V130c0-30 28-42 28-56z" fill="#D9C9A8"/><rect x="28" y="150" width="64" height="96" rx="2" fill="#FFFFFF"/><rect x="38" y="166" width="44" height="2" fill="#111111"/><rect x="44" y="176" width="32" height="3" fill="#D4A62A"/></svg></div>
 <div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:20px">
 <div style="font-size:13px;letter-spacing:0.2em;text-transform:uppercase;color:#8A6511;font-weight:500">Featured</div>
-<h2 style="margin:0;font-family:'Inter',sans-serif;font-weight:600;font-size:56px;line-height:1.05">Signature Vinegar</h2>
-<p style="margin:0;color:#5C5C5C;font-weight:400;max-width:420px">Short product description. Tasting notes and best uses go here.</p>
-<div style="display:flex;flex-direction:column;border-top:1px solid #E2E0DC;font-size:15px"><div style="display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #E2E0DC"><span style="color:#5C5C5C">Size</span><span>[SIZE]</span></div><div style="display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #E2E0DC"><span style="color:#5C5C5C">Availability</span><span>In stock</span></div><div style="display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #E2E0DC"><span style="color:#5C5C5C">Price</span><span style="font-size:20px">₱ [PRICE]</span></div></div>
+<h2 style="margin:0;font-family:'Inter',sans-serif;font-weight:600;font-size:56px;line-height:1.05" data-product="name">Signature Vinegar</h2>
+<p style="margin:0;color:#5C5C5C;font-weight:400;max-width:420px" data-product="description">Short product description. Tasting notes and best uses go here.</p>
+<div style="display:flex;flex-direction:column;border-top:1px solid #E2E0DC;font-size:15px"><div style="display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #E2E0DC"><span style="color:#5C5C5C">Size</span><span data-product="size">[SIZE]</span></div><div style="display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #E2E0DC"><span style="color:#5C5C5C">Availability</span><span data-product="stock">In stock</span></div><div style="display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #E2E0DC"><span style="color:#5C5C5C">Price</span><span style="font-size:20px">₱ <span data-product="price">[PRICE]</span></span></div></div>
 <div><a href="product.html" style="display:inline-flex;align-items:center;min-height:52px;padding:0 36px;background:#D4A62A;color:#111111;text-decoration:none;font-size:14px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase">View Product</a></div>
 </div>
 </div>
@@ -150,5 +150,7 @@ a{color:#8A6511}a:hover{color:#111111}
 </div>
 
 </div>
+<script src="/js/api.js"></script>
+<script src="/js/product-public.js"></script>
 </body>
 </html>

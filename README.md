@@ -1,23 +1,56 @@
-# Vinegar shop: static front-end (Design 4, gold accent)
+# RNRNR: vinegar shop
 
-Plain HTML, no build step. Open `index.html` in a browser.
+A small site for one locally made vinegar. Visitors send an **inquiry** (no cart or checkout).
+The owner gets an email and can read inquiries and edit the product in an admin area.
 
+- `public/` the pages (plain HTML, Inter font) and their small scripts in `public/js/`
+- `server/` Express API + Postgres, serves `public/` too, so one command runs everything
 
-- Admin screens: admin/login, admin/orders, admin/product, admin/messages (layout only, noindex)
-- Fonts: Inter + Instrument Serif via Google Fonts
-- Placeholders in [SQUARE BRACKETS] (brand, prices, contact details) are for you to fill in
-- These are static layouts: buttons and forms do nothing yet. Wiring (Turnstile, Resend email,
-  admin login, orders/stock, payments) is in the "Vinegar Site: Feature Setup Guide" doc.
-- To build it for real, move each page into a React component (Vite + React Router) and
-  replace the repeated blocks with data from your API.
+How an inquiry travels: form → Cloudflare Turnstile check → saved in Postgres → email through Resend → shows in Admin > Inquiries.
 
-## Run on localhost (live reload)
+## Run on localhost
 
-```
-npm install
-npm run dev
-```
+1. Install Node 20+ and have a Postgres database (a free Neon database works).
+2. Set up the settings file:
+   ```
+   copy .env.example .env        (Mac/Linux: cp .env.example .env)
+   ```
+   Put your database address in `DATABASE_URL`.
+3. Make your admin password hash, and paste the printed line into `.env`:
+   ```
+   npm run hash -- "choose-a-password"
+   ```
+4. Install, create the tables, and start:
+   ```
+   npm install
+   npm run db:setup
+   npm run dev
+   ```
+5. Open http://localhost:3000 (site), http://localhost:3000/admin/login.html (admin).
 
-Opens http://localhost:3000 and reloads the page whenever a file changes.
-After `git pull`, the browser refreshes by itself.
-No Node? Run `python -m http.server 3000` and open http://localhost:3000 (no auto-reload).
+The server restarts by itself when you change server files. For page changes, refresh the browser.
+After a `git pull`, run `npm install` again if `package.json` changed.
+
+## Settings (`.env`)
+
+| Setting | What it does |
+|---|---|
+| `DATABASE_URL` | Postgres connection string |
+| `ADMIN_USERNAME`, `ADMIN_PASSWORD_HASH` | Admin login (hash from `npm run hash`) |
+| `TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY` | Spam check. The ones in `.env.example` are Cloudflare's test keys (always pass), fine for localhost |
+| `RESEND_API_KEY`, `INQUIRY_ALERT_EMAIL` | Email alerts. Leave empty on localhost: the alert prints in the terminal instead |
+| `SITE_URL` | Public address, used for the link in the email |
+
+Until you verify a domain in Resend, `INQUIRY_ALERT_EMAIL` must be the email on your Resend account.
+
+## Going live (checklist)
+
+- Create real Turnstile keys (Cloudflare dashboard) and set both in the host's settings
+- Set `RESEND_API_KEY`, `INQUIRY_ALERT_EMAIL`, `SITE_URL`
+- Use a strong admin password and keep `.env` out of git (it is already ignored)
+- Run `npm run db:setup` once against the live database, then `npm start`
+- Admin logins end when the server restarts (by design, one admin account)
+
+## Tests
+
+`npm test` runs the API tests against an in-memory database (no setup needed).

@@ -36,17 +36,20 @@ a{color:#8A6511}a:hover{color:#111111}
 <!-- FORM + INFO -->
 <div style="width:100%;max-width:1240px;margin:0 auto;padding:72px 40px 96px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:72px;align-items:flex-start">
 <!-- form -->
-<div style="flex:1.4 1 460px;min-width:0;display:flex;flex-direction:column;gap:20px">
+<form id="inquiry-form" novalidate style="flex:1.4 1 460px;min-width:0;display:flex;flex-direction:column;gap:20px">
 <div style="display:flex;flex-wrap:wrap;gap:20px">
-<div style="flex:1 1 220px;display:flex;flex-direction:column;gap:6px"><label for="c-name" style="font-size:14px;font-weight:500">Name</label><input id="c-name" type="text" style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
-<div style="flex:1 1 220px;display:flex;flex-direction:column;gap:6px"><label for="c-email" style="font-size:14px;font-weight:500">Email address</label><input id="c-email" type="email" style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
+<div style="flex:1 1 220px;display:flex;flex-direction:column;gap:6px"><label for="c-name" style="font-size:14px;font-weight:500">Name</label><input id="c-name" name="name" type="text" autocomplete="name" required style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
+<div style="flex:1 1 220px;display:flex;flex-direction:column;gap:6px"><label for="c-email" style="font-size:14px;font-weight:500">Email address</label><input id="c-email" name="email" type="email" autocomplete="email" required style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
 </div>
-<div style="display:flex;flex-direction:column;gap:6px"><label for="c-phone" style="font-size:14px;font-weight:500">Phone <span style="color:#5C5C5C;font-weight:400">(optional)</span></label><input id="c-phone" type="tel" placeholder="09XX XXX XXXX" style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
-<div style="display:flex;flex-direction:column;gap:6px"><label for="c-qty" style="font-size:14px;font-weight:500">Bottles you would like <span style="color:#5C5C5C;font-weight:400">(optional)</span></label><input id="c-qty" type="number" min="1" style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
-<div style="display:flex;flex-direction:column;gap:6px"><label for="c-msg" style="font-size:14px;font-weight:500">How can we help?</label><textarea id="c-msg" rows="6" style="padding:14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%;resize:vertical"></textarea></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="c-phone" style="font-size:14px;font-weight:500">Phone <span style="color:#5C5C5C;font-weight:400">(optional)</span></label><input id="c-phone" name="phone" type="tel" placeholder="09XX XXX XXXX" style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="c-qty" style="font-size:14px;font-weight:500">Bottles you would like <span style="color:#5C5C5C;font-weight:400">(optional)</span></label><input id="c-qty" name="bottles" type="number" min="1" style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="c-msg" style="font-size:14px;font-weight:500">How can we help?</label><textarea id="c-msg" name="message" required rows="6" style="padding:14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%;resize:vertical"></textarea></div>
+<div id="turnstile"></div>
+<div id="form-status" role="alert" hidden style="background:#F6E3A8;color:#4A3A07;padding:12px 14px;font-size:14px"></div>
 <div style="font-size:13px;color:#5C5C5C">A quick spam check (Cloudflare Turnstile) runs when you press Send. You will only see it if it needs an answer.</div>
-<div><button type="button" style="min-height:56px;padding:0 44px;background:#D4A62A;color:#111111;border:none;font-size:14px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;font-family:inherit;cursor:pointer">Send inquiry</button></div>
-</div>
+<div><button type="submit" style="min-height:56px;padding:0 44px;background:#D4A62A;color:#111111;border:none;font-size:14px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;font-family:inherit;cursor:pointer">Send inquiry</button></div>
+</form>
+<div id="form-thanks" tabindex="-1" hidden style="flex:1.4 1 460px;min-width:0;background:#F3F1EE;padding:40px;box-sizing:border-box"><h2 style="margin:0 0 8px;font-family:'Inter',sans-serif;font-weight:600;font-size:32px">Thank you.</h2><p style="margin:0;color:#5C5C5C">We got your inquiry and will reply by email soon.</p></div>
 <!-- info -->
 <div style="flex:1 1 320px;min-width:0;display:flex;flex-direction:column">
 <div style="font-size:13px;letter-spacing:0.2em;text-transform:uppercase;color:#8A6511;font-weight:500;padding-bottom:16px;border-bottom:1px solid #111111">Reach us</div>
@@ -72,5 +75,7 @@ a{color:#8A6511}a:hover{color:#111111}
 </div>
 
 </div>
+<script src="/js/api.js"></script>
+<script src="/js/inquiry.js"></script>
 </body>
 </html>

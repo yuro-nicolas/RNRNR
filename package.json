@@ -1,11 +1,21 @@
 {
   "name": "rnrnr",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
+  "type": "module",
+  "engines": { "node": ">=20" },
   "scripts": {
-    "dev": "live-server --port=3000 --open=/index.html"
+    "dev": "node --watch --env-file=.env server/server.js",
+    "start": "node server/server.js",
+    "db:setup": "node --env-file=.env server/db/run.js server/db/schema.sql",
+    "hash": "node server/scripts/generate-password-hash.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "pg": "^8.23.0"
   },
   "devDependencies": {
-    "live-server": "^1.2.2"
+    "pg-mem": "^3.0.5"
   }
 }
