@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin Product | Your Brand</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Instrument+Serif&display=swap">
+<style>
+body{margin:0}
+a{color:#8A6511}a:hover{color:#111111}
+</style>
+</head>
+<body>
+<div style="display:flex;flex-wrap:wrap;background:#F3F1EE;color:#111111;font-family:'Inter',sans-serif;font-size:16px;line-height:1.6;min-height:1600px">
+
+<!-- SIDEBAR -->
+<div style="flex:1 1 240px;max-width:280px;min-width:220px;background:#111111;color:#FFFFFF;padding:32px 24px;box-sizing:border-box;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:2px"><div style="font-size:16px;font-weight:600;letter-spacing:0.22em;text-transform:uppercase">Your Brand</div><div style="font-size:13px;color:#C9C4B8">Admin</div></div>
+<div style="display:flex;flex-direction:column;gap:4px;font-size:15px">
+<a href="orders.html" style="display:flex;align-items:center;min-height:44px;padding:0 14px;color:#FFFFFF;text-decoration:none">Orders</a>
+<a href="product.html" style="display:flex;align-items:center;min-height:44px;padding:0 14px;background:#D4A62A;color:#111111;text-decoration:none;font-weight:600">Product</a>
+<a href="messages.html" style="display:flex;align-items:center;min-height:44px;padding:0 14px;color:#FFFFFF;text-decoration:none">Messages</a>
+</div>
+<div style="display:flex;flex-direction:column;gap:4px;font-size:14px;margin-top:auto">
+<a href="../index.html" style="display:flex;align-items:center;min-height:44px;padding:0 14px;color:#C9C4B8;text-decoration:none">View site</a>
+<a href="login.html" style="display:flex;align-items:center;min-height:44px;padding:0 14px;color:#C9C4B8;text-decoration:none">Log out</a>
+</div>
+</div>
+
+<!-- CONTENT -->
+<div style="flex:999 1 560px;min-width:0;padding:40px;box-sizing:border-box;display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<h1 style="margin:0;font-family:'Instrument Serif',serif;font-weight:400;font-size:56px;line-height:1;letter-spacing:-0.02em">Product</h1>
+<div style="color:#5C5C5C;font-size:15px">Edit the one vinegar you sell. Changes show on the shop after you save.</div>
+</div>
+
+<div style="max-width:880px;background:#FFFFFF;border-top:4px solid #D4A62A;padding:36px;box-sizing:border-box;display:flex;flex-direction:column;gap:22px">
+
+<div style="display:flex;flex-direction:column;gap:6px"><label for="p-name" style="font-size:14px;font-weight:500">Name</label><input id="p-name" type="text" value="Signature Vinegar" style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
+
+<div style="display:flex;flex-wrap:wrap;gap:18px">
+<div style="flex:1 1 180px;display:flex;flex-direction:column;gap:6px"><label for="p-price" style="font-size:14px;font-weight:500">Price (₱)</label><input id="p-price" type="number" min="0" step="0.01" style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
+<div style="flex:1 1 180px;display:flex;flex-direction:column;gap:6px"><label for="p-stock" style="font-size:14px;font-weight:500">Stock (bottles)</label><input id="p-stock" type="number" min="0" style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
+<div style="flex:1 1 180px;display:flex;flex-direction:column;gap:6px"><label for="p-size" style="font-size:14px;font-weight:500">Size</label><input id="p-size" type="text" placeholder="e.g. 500 ml" style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:6px"><label for="p-desc" style="font-size:14px;font-weight:500">Description</label><textarea id="p-desc" rows="5" style="padding:14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%;resize:vertical"></textarea></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="p-ing" style="font-size:14px;font-weight:500">Ingredients</label><textarea id="p-ing" rows="2" style="padding:14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%;resize:vertical"></textarea></div>
+
+<div style="display:flex;flex-direction:column;gap:12px">
+<div style="font-size:14px;font-weight:500">Photos</div>
+<div style="display:flex;flex-wrap:wrap;gap:14px">
+
+<div style="width:140px;display:flex;flex-direction:column;gap:6px">
+<div style="width:140px;height:140px;background:repeating-linear-gradient(135deg,#E8E5E0 0 12px,#EEEBE6 12px 24px);display:flex;align-items:center;justify-content:center;font-size:12px;color:#5C5C5C">Photo 1 (main)</div>
+<button type="button" style="min-height:44px;border:1px solid #111111;background:#FFFFFF;font-family:inherit;font-size:13px;cursor:pointer">Remove</button>
+</div>
+
+<div style="width:140px;display:flex;flex-direction:column;gap:6px">
+<div style="width:140px;height:140px;background:repeating-linear-gradient(135deg,#E8E5E0 0 12px,#EEEBE6 12px 24px);display:flex;align-items:center;justify-content:center;font-size:12px;color:#5C5C5C">Photo 2</div>
+<button type="button" style="min-height:44px;border:1px solid #111111;background:#FFFFFF;font-family:inherit;font-size:13px;cursor:pointer">Remove</button>
+</div>
+
+<div style="width:140px;display:flex;flex-direction:column;gap:6px">
+<div style="width:140px;height:140px;background:repeating-linear-gradient(135deg,#E8E5E0 0 12px,#EEEBE6 12px 24px);display:flex;align-items:center;justify-content:center;font-size:12px;color:#5C5C5C">Photo 3</div>
+<button type="button" style="min-height:44px;border:1px solid #111111;background:#FFFFFF;font-family:inherit;font-size:13px;cursor:pointer">Remove</button>
+</div>
+
+<label for="p-upload" style="width:140px;height:140px;border:2px dashed #8A6511;display:flex;align-items:center;justify-content:center;text-align:center;font-size:14px;color:#8A6511;font-weight:500;cursor:pointer;box-sizing:border-box;padding:8px">+ Upload photo</label>
+<input id="p-upload" type="file" accept="image/*" style="position:absolute;left:-9999px">
+</div>
+<div style="font-size:13px;color:#5C5C5C">Photos go straight from your browser to image storage. The first photo is the main one.</div>
+</div>
+
+<label for="p-visible" style="display:flex;gap:12px;align-items:center;min-height:44px;cursor:pointer"><input id="p-visible" type="checkbox" checked style="width:20px;height:20px;accent-color:#111111"><span>Visible on the site</span></label>
+
+<div style="display:flex;flex-wrap:wrap;gap:12px;border-top:1px solid #E2E0DC;padding-top:22px">
+<button type="button" style="min-height:56px;padding:0 40px;background:#D4A62A;color:#111111;border:none;font-size:14px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;font-family:inherit;cursor:pointer">Save product</button>
+<a href="orders.html" style="display:inline-flex;align-items:center;min-height:56px;padding:0 40px;border:1px solid #111111;color:#111111;text-decoration:none;font-size:14px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase">Cancel</a>
+</div>
+</div>
+</div>
+
+</div>
+</body>
+</html>

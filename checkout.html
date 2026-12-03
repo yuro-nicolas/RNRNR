@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout | Your Brand</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Instrument+Serif&display=swap">
+<style>
+body{margin:0}
+a{color:#8A6511}a:hover{color:#111111}
+fieldset{border:none;margin:0;padding:0;min-width:0}
+</style>
+</head>
+<body>
+<div style="display:flex;flex-direction:column;background:#FFFFFF;color:#111111;font-family:'Inter',sans-serif;font-weight:400;font-size:16px;line-height:1.65">
+
+<!-- SIMPLE HEADER -->
+<div style="width:100%;max-width:1240px;margin:0 auto;padding:28px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+<a href="index.html" style="font-size:18px;font-weight:600;letter-spacing:0.24em;text-transform:uppercase;color:#111111;text-decoration:none;min-height:44px;display:inline-flex;align-items:center">Your Brand</a>
+<a href="cart.html" style="display:inline-flex;align-items:center;min-height:44px;font-size:14px">← Back to cart</a>
+</div>
+
+<!-- CHECKOUT -->
+<div style="width:100%;max-width:1240px;margin:0 auto;padding:16px 40px 96px;box-sizing:border-box;display:flex;flex-direction:column;gap:40px">
+<h1 style="margin:0;font-family:'Instrument Serif',serif;font-weight:400;font-size:72px;line-height:1;letter-spacing:-0.02em">Checkout</h1>
+<div style="display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start">
+
+<!-- form -->
+<div style="flex:2 1 520px;min-width:0;display:flex;flex-direction:column;gap:44px">
+
+<fieldset style="display:flex;flex-direction:column;gap:18px">
+<legend style="font-size:13px;letter-spacing:0.2em;text-transform:uppercase;color:#8A6511;font-weight:500;padding-bottom:12px;border-bottom:1px solid #111111;width:100%;margin-bottom:18px">1 · Your details</legend>
+<div style="display:flex;flex-wrap:wrap;gap:18px">
+<div style="flex:1 1 220px;display:flex;flex-direction:column;gap:6px"><label for="k-name" style="font-size:14px;font-weight:500">Full name</label><input id="k-name" type="text" style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
+<div style="flex:1 1 220px;display:flex;flex-direction:column;gap:6px"><label for="k-phone" style="font-size:14px;font-weight:500">Phone</label><input id="k-phone" type="tel" placeholder="09XX XXX XXXX" style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="k-email" style="font-size:14px;font-weight:500">Email address</label><input id="k-email" type="email" style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"><span style="font-size:13px;color:#5C5C5C">Your order confirmation is sent here.</span></div>
+</fieldset>
+
+<fieldset style="display:flex;flex-direction:column;gap:18px">
+<legend style="font-size:13px;letter-spacing:0.2em;text-transform:uppercase;color:#8A6511;font-weight:500;padding-bottom:12px;border-bottom:1px solid #111111;width:100%;margin-bottom:18px">2 · Delivery address</legend>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="k-addr" style="font-size:14px;font-weight:500">Street address</label><input id="k-addr" type="text" style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
+<div style="display:flex;flex-wrap:wrap;gap:18px">
+<div style="flex:2 1 220px;display:flex;flex-direction:column;gap:6px"><label for="k-city" style="font-size:14px;font-weight:500">City / municipality</label><input id="k-city" type="text" style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
+<div style="flex:1 1 140px;display:flex;flex-direction:column;gap:6px"><label for="k-zip" style="font-size:14px;font-weight:500">Postal code</label><input id="k-zip" type="text" style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="k-notes" style="font-size:14px;font-weight:500">Delivery notes <span style="color:#5C5C5C;font-weight:400">(optional)</span></label><textarea id="k-notes" rows="3" style="padding:14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%;resize:vertical"></textarea></div>
+</fieldset>
+
+<fieldset style="display:flex;flex-direction:column;gap:12px">
+<legend style="font-size:13px;letter-spacing:0.2em;text-transform:uppercase;color:#8A6511;font-weight:500;padding-bottom:12px;border-bottom:1px solid #111111;width:100%;margin-bottom:18px">3 · Payment</legend>
+<label for="p-cod" style="display:flex;gap:14px;align-items:flex-start;padding:16px;border:2px solid #D4A62A;cursor:pointer"><input id="p-cod" type="radio" name="pay" checked style="width:20px;height:20px;margin-top:3px;accent-color:#111111"><span><span style="font-weight:500;display:block">Cash on delivery</span><span style="font-size:14px;color:#5C5C5C">Pay when your order arrives.</span></span></label>
+<label for="p-bank" style="display:flex;gap:14px;align-items:flex-start;padding:16px;border:1px solid #E2E0DC;cursor:pointer"><input id="p-bank" type="radio" name="pay" style="width:20px;height:20px;margin-top:3px;accent-color:#111111"><span><span style="font-weight:500;display:block">Bank or e-wallet transfer</span><span style="font-size:14px;color:#5C5C5C">We email you the account details. [Add accepted banks and e-wallets.]</span></span></label>
+<label for="p-online" style="display:flex;gap:14px;align-items:flex-start;padding:16px;border:1px solid #E2E0DC;cursor:pointer"><input id="p-online" type="radio" name="pay" style="width:20px;height:20px;margin-top:3px;accent-color:#111111"><span><span style="font-weight:500;display:block">Pay online</span><span style="font-size:14px;color:#5C5C5C">[Optional. Cards and e-wallets through a payment provider, added later.]</span></span></label>
+</fieldset>
+
+<div style="display:flex;flex-direction:column;gap:14px">
+<div style="font-size:13px;color:#5C5C5C">A quick spam check (Cloudflare Turnstile) runs when you place the order. You will only see it if it needs an answer.</div>
+<div><button type="button" style="min-height:60px;padding:0 56px;background:#D4A62A;color:#111111;border:none;font-size:14px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;font-family:inherit;cursor:pointer">Place order</button></div>
+</div>
+</div>
+
+<!-- summary -->
+<div style="flex:1 1 320px;min-width:0;background:#F3F1EE;padding:32px;box-sizing:border-box;display:flex;flex-direction:column;gap:16px">
+<div style="font-size:13px;letter-spacing:0.2em;text-transform:uppercase;color:#8A6511;font-weight:500">Your order</div>
+<div style="display:flex;gap:16px;align-items:center;padding-bottom:16px;border-bottom:1px solid #E2E0DC">
+<div style="width:72px;height:72px;background:#FFFFFF;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 120 300" width="28" height="70" role="img" aria-label="Vinegar bottle illustration"><rect x="46" y="4" width="28" height="30" rx="3" fill="#111111"/><path d="M48 34h24v40c0 14 28 26 28 56v150c0 10-8 16-16 16H36c-8 0-16-6-16-16V130c0-30 28-42 28-56z" fill="#D9C9A8"/><rect x="28" y="150" width="64" height="96" rx="2" fill="#FFFFFF"/><rect x="44" y="176" width="32" height="6" fill="#D4A62A"/></svg></div>
+<div style="flex:1;min-width:0"><div style="font-family:'Instrument Serif',serif;font-size:22px;line-height:1.1">Signature Vinegar</div><div style="font-size:14px;color:#5C5C5C">[SIZE] · Qty 1</div></div>
+<div>₱ [PRICE]</div>
+</div>
+<div style="display:flex;justify-content:space-between"><span style="color:#5C5C5C">Subtotal</span><span>₱ [SUBTOTAL]</span></div>
+<div style="display:flex;justify-content:space-between"><span style="color:#5C5C5C">Shipping</span><span>₱ [FEE]</span></div>
+<div style="display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid #111111;padding-top:16px"><span style="font-weight:500">Total</span><span style="font-family:'Instrument Serif',serif;font-size:32px">₱ [TOTAL]</span></div>
+<div style="font-size:13px;color:#5C5C5C">Prices are confirmed by our server when you place the order.</div>
+</div>
+
+</div>
+</div>
+
+<!-- MINIMAL FOOTER -->
+<div style="border-top:1px solid #E2E0DC">
+<div style="width:100%;max-width:1240px;margin:0 auto;padding:28px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px;color:#5C5C5C"><div>© 2026 Your Brand. All rights reserved.</div><div style="display:flex;gap:20px;flex-wrap:wrap"><a href="faq.html" style="color:#5C5C5C">FAQ</a><a href="contact.html" style="color:#5C5C5C">Contact</a><a href="#" style="color:#5C5C5C">Privacy Policy</a><a href="#" style="color:#5C5C5C">Shipping &amp; Returns</a></div></div>
+</div>
+
+</div>
+</body>
+</html>
