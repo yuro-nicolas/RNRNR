@@ -16,6 +16,8 @@ export function createApp() {
   app.disable("x-powered-by");
 
   app.use((req, res, next) => {
+    // NOINDEX=true on a preview site keeps search engines from listing it.
+    if (process.env.NOINDEX === "true") res.set("X-Robots-Tag", "noindex, nofollow");
     res.set({
       "X-Content-Type-Options": "nosniff",
       "X-Frame-Options": "DENY",

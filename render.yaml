@@ -1,0 +1,31 @@
+# Render blueprint: one web service that serves the site and the API.
+# Secrets are marked sync:false, so Render asks you for them (they are never stored in git).
+services:
+  - type: web
+    name: aslam-king
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: NOINDEX            # set to "false" when the site goes public
+        value: "true"
+      - key: DATABASE_URL
+        sync: false
+      - key: ADMIN_USERNAME
+        sync: false
+      - key: ADMIN_PASSWORD_HASH
+        sync: false
+      - key: TURNSTILE_SITE_KEY
+        sync: false
+      - key: TURNSTILE_SECRET_KEY
+        sync: false
+      - key: RESEND_API_KEY
+        sync: false
+      - key: INQUIRY_ALERT_EMAIL
+        sync: false
+      - key: SITE_URL
+        sync: false

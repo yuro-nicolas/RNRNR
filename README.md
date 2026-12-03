@@ -54,3 +54,13 @@ Until you verify a domain in Resend, `INQUIRY_ALERT_EMAIL` must be the email on 
 ## Tests
 
 `npm test` runs the API tests against an in-memory database (no setup needed).
+
+## Hosting a preview (Render + Neon)
+
+1. Create the tables once, from your own computer, against the live database: put the Neon address in `.env` as `DATABASE_URL`, then run `npm run db:setup`.
+2. On render.com choose New > Blueprint, connect this GitHub repo; it reads `render.yaml`.
+3. Fill in the settings Render asks for (same names as `.env.example`). Set `SITE_URL` to the address Render gives you.
+4. After the first deploy, open `/health`. It should say `{"status":"ok"}`.
+
+The free plan sleeps after about 15 minutes without visitors, so the first load can take up to a minute.
+Admin logins also end when it sleeps. `NOINDEX=true` keeps the preview out of Google.
