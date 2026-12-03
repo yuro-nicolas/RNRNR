@@ -9,28 +9,30 @@
 body{margin:0}
 a{color:#8A6511}a:hover{color:#111111}
 </style>
+<link rel="stylesheet" href="/css/base.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 <div style="display:flex;flex-direction:column;background:#FFFFFF;color:#111111;font-family:'Inter',sans-serif;font-weight:400;font-size:16px;line-height:1.65">
 
 <!-- NAV -->
 <div style="width:100%;max-width:1240px;margin:0 auto;padding:28px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
 <div style="font-size:18px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase">Your Brand</div>
-<div style="display:flex;flex-wrap:wrap;gap:4px 32px;align-items:center;font-size:14px;letter-spacing:0.04em">
+<nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:4px 32px;align-items:center;font-size:14px;letter-spacing:0.04em">
 <a href="index.html" style="color:#111111;text-decoration:none;min-height:44px;display:inline-flex;align-items:center">Home</a>
 <a href="shop.html" style="color:#111111;text-decoration:none;min-height:44px;display:inline-flex;align-items:center">Shop</a>
-<a href="about.html" style="color:#111111;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;border-bottom:2px solid #D4A62A">Our Story</a>
+<a href="about.html" style="color:#111111;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;border-bottom:2px solid #D4A62A" aria-current="page">Our Story</a>
 <a href="contact.html" style="color:#111111;text-decoration:none;min-height:44px;display:inline-flex;align-items:center">Inquire</a>
-</div>
+</nav>
 </div>
 
 <!-- HERO -->
 <div style="width:100%;max-width:1240px;margin:0 auto;padding:48px 40px 80px;box-sizing:border-box;display:flex;flex-direction:column;gap:40px">
 <div style="display:flex;flex-direction:column;gap:20px;max-width:760px">
-<div style="font-size:13px;letter-spacing:0.2em;text-transform:uppercase;color:#8A6511;font-weight:500">Our story</div>
-<h1 style="margin:0;font-family:'Inter',sans-serif;font-weight:600;font-size:88px;line-height:1;letter-spacing:-0.03em">Made here, for the people here.</h1>
+<div style="font-size:14px;letter-spacing:0.2em;text-transform:uppercase;color:#8A6511;font-weight:500">Our story</div>
+<h1 id="main" tabindex="-1" style="margin:0;font-family:'Inter',sans-serif;font-weight:600;font-size:88px;line-height:1;letter-spacing:-0.03em">Made here, for the people here.</h1>
 </div>
-<div style="min-height:420px;background:repeating-linear-gradient(135deg,#E8E5E0 0 12px,#EEEBE6 12px 24px);border-bottom:6px solid #D4A62A;display:flex;align-items:flex-end;padding:20px;box-sizing:border-box;font-size:13px;color:#5C5C5C">Photo: the people and place behind the brand</div>
+<div style="min-height:420px;background:repeating-linear-gradient(135deg,#E8E5E0 0 12px,#EEEBE6 12px 24px);border-bottom:6px solid #D4A62A;display:flex;align-items:flex-end;padding:20px;box-sizing:border-box;font-size:14px;color:#5C5C5C">Photo: the people and place behind the brand</div>
 </div>
 
 <!-- COMPANY BACKGROUND -->
@@ -45,8 +47,8 @@ a{color:#8A6511}a:hover{color:#111111}
 <!-- MISSION / VISION -->
 <div style="background:#F3F1EE">
 <div style="width:100%;max-width:1240px;margin:0 auto;padding:96px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:64px">
-<div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:16px;border-top:2px solid #D4A62A;padding-top:24px"><div style="font-size:13px;letter-spacing:0.2em;text-transform:uppercase;color:#8A6511;font-weight:500">Mission</div><p style="margin:0;font-family:'Inter',sans-serif;font-size:34px;line-height:1.2">[One or two sentences on what you do every day and who you do it for.]</p></div>
-<div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:16px;border-top:2px solid #D4A62A;padding-top:24px"><div style="font-size:13px;letter-spacing:0.2em;text-transform:uppercase;color:#8A6511;font-weight:500">Vision</div><p style="margin:0;font-family:'Inter',sans-serif;font-size:34px;line-height:1.2">[One or two sentences on where you want the brand to be in the future.]</p></div>
+<div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:16px;border-top:2px solid #D4A62A;padding-top:24px"><div style="font-size:14px;letter-spacing:0.2em;text-transform:uppercase;color:#8A6511;font-weight:500">Mission</div><p style="margin:0;font-family:'Inter',sans-serif;font-size:34px;line-height:1.2">[One or two sentences on what you do every day and who you do it for.]</p></div>
+<div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:16px;border-top:2px solid #D4A62A;padding-top:24px"><div style="font-size:14px;letter-spacing:0.2em;text-transform:uppercase;color:#8A6511;font-weight:500">Vision</div><p style="margin:0;font-family:'Inter',sans-serif;font-size:34px;line-height:1.2">[One or two sentences on where you want the brand to be in the future.]</p></div>
 </div>
 </div>
 
@@ -56,19 +58,19 @@ a{color:#8A6511}a:hover{color:#111111}
 <div style="display:flex;flex-wrap:wrap;gap:40px">
 
 <div style="flex:1 1 260px;min-width:0;border-top:1px solid #111111;padding-top:20px;display:flex;flex-direction:column;gap:8px">
-<div style="font-size:13px;letter-spacing:0.16em;color:#8A6511;font-weight:500">01</div>
+<div style="font-size:14px;letter-spacing:0.16em;color:#8A6511;font-weight:500">01</div>
 <div style="font-size:22px;font-weight:500">Locally made</div>
 <div style="color:#5C5C5C;font-weight:400">Produced close to home, by people you can trust.</div>
 </div>
 
 <div style="flex:1 1 260px;min-width:0;border-top:1px solid #111111;padding-top:20px;display:flex;flex-direction:column;gap:8px">
-<div style="font-size:13px;letter-spacing:0.16em;color:#8A6511;font-weight:500">02</div>
+<div style="font-size:14px;letter-spacing:0.16em;color:#8A6511;font-weight:500">02</div>
 <div style="font-size:22px;font-weight:500">Simple ingredients</div>
 <div style="color:#5C5C5C;font-weight:400">Carefully chosen, nothing you cannot pronounce.</div>
 </div>
 
 <div style="flex:1 1 260px;min-width:0;border-top:1px solid #111111;padding-top:20px;display:flex;flex-direction:column;gap:8px">
-<div style="font-size:13px;letter-spacing:0.16em;color:#8A6511;font-weight:500">03</div>
+<div style="font-size:14px;letter-spacing:0.16em;color:#8A6511;font-weight:500">03</div>
 <div style="font-size:22px;font-weight:500">Made with care</div>
 <div style="color:#5C5C5C;font-weight:400">Small batches, checked by hand before bottling.</div>
 </div>
@@ -93,7 +95,7 @@ a{color:#8A6511}a:hover{color:#111111}
 <div style="flex:1 1 200px;min-width:0;display:flex;flex-direction:column;gap:6px;font-size:14px;color:#5C5C5C"><div style="font-weight:600;margin-bottom:6px;color:#111111">Contact</div><div>[EMAIL ADDRESS]</div><div>[PHONE NUMBER]</div><div>[BUSINESS ADDRESS]</div></div>
 <div style="flex:1 1 160px;min-width:0;display:flex;flex-direction:column;gap:6px;font-size:14px"><div style="font-weight:600;margin-bottom:6px">Follow</div><a href="#" style="color:#5C5C5C">Facebook</a><a href="#" style="color:#5C5C5C">Instagram</a><a href="#" style="color:#5C5C5C">TikTok</a></div>
 </div>
-<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid #E2E0DC;padding-top:24px;font-size:13px;color:#5C5C5C"><div>© 2026 Your Brand. All rights reserved.</div><div style="display:flex;gap:20px"><a href="#" style="color:#5C5C5C">Privacy Policy</a><a href="#" style="color:#5C5C5C">Shipping &amp; Returns</a><a href="#" style="color:#5C5C5C">Terms</a></div></div>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid #E2E0DC;padding-top:24px;font-size:14px;color:#5C5C5C"><div>© 2026 Your Brand. All rights reserved.</div><div style="display:flex;gap:20px"><a href="#" style="color:#5C5C5C">Privacy Policy</a><a href="#" style="color:#5C5C5C">Shipping &amp; Returns</a><a href="#" style="color:#5C5C5C">Terms</a></div></div>
 </div>
 </div>
 

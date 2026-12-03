@@ -1,0 +1,27 @@
+/* Shared accessibility basics for every page. */
+html { -webkit-text-size-adjust: 100%; }
+
+/* Clear keyboard focus on everything you can tab to */
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible,
+select:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
+  outline: 3px solid #111111;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px #D4A62A;
+}
+[tabindex="-1"]:focus { outline: none; box-shadow: none; }
+[tabindex="-1"]:focus-visible { outline: 3px solid #111111; outline-offset: 4px; box-shadow: none; }
+
+/* Skip link: first thing a keyboard or screen reader user reaches */
+.skip-link {
+  position: absolute; left: 16px; top: -100px; z-index: 100;
+  background: #111111; color: #FFFFFF; padding: 12px 20px; font-size: 16px; font-weight: 600;
+  text-decoration: none;
+}
+.skip-link:focus { top: 16px; }
+
+/* Fields with a problem: a thick red border, not colour alone (the message says what is wrong) */
+[aria-invalid="true"] { border: 2px solid #B42318 !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

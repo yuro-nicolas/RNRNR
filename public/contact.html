@@ -9,27 +9,29 @@
 body{margin:0}
 a{color:#8A6511}a:hover{color:#111111}
 </style>
+<link rel="stylesheet" href="/css/base.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 <div style="display:flex;flex-direction:column;background:#FFFFFF;color:#111111;font-family:'Inter',sans-serif;font-weight:400;font-size:16px;line-height:1.65">
 
 <!-- NAV -->
 <div style="width:100%;max-width:1240px;margin:0 auto;padding:28px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
 <div style="font-size:18px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase">Your Brand</div>
-<div style="display:flex;flex-wrap:wrap;gap:4px 32px;align-items:center;font-size:14px;letter-spacing:0.04em">
+<nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:4px 32px;align-items:center;font-size:14px;letter-spacing:0.04em">
 <a href="index.html" style="color:#111111;text-decoration:none;min-height:44px;display:inline-flex;align-items:center">Home</a>
 <a href="shop.html" style="color:#111111;text-decoration:none;min-height:44px;display:inline-flex;align-items:center">Shop</a>
 <a href="about.html" style="color:#111111;text-decoration:none;min-height:44px;display:inline-flex;align-items:center">Our Story</a>
-<a href="contact.html" style="color:#111111;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;border-bottom:2px solid #D4A62A">Inquire</a>
-</div>
+<a href="contact.html" style="color:#111111;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;border-bottom:2px solid #D4A62A" aria-current="page">Inquire</a>
+</nav>
 </div>
 
 <!-- HEADER -->
 <div style="background:#F3F1EE">
 <div style="width:100%;max-width:1240px;margin:0 auto;padding:64px 40px;box-sizing:border-box;display:flex;flex-direction:column;gap:12px">
 <div style="font-size:14px;color:#5C5C5C"><a href="index.html">Home</a> &nbsp;/&nbsp; Inquire</div>
-<h1 style="margin:0;font-family:'Inter',sans-serif;font-weight:600;font-size:80px;line-height:1;letter-spacing:-0.03em">Inquire</h1>
-<p style="margin:0;color:#5C5C5C;font-weight:400;font-size:18px;max-width:480px">Want to order or have a question about the vinegar? Send us an inquiry and we will reply by email.</p>
+<h1 id="main" tabindex="-1" style="margin:0;font-family:'Inter',sans-serif;font-weight:600;font-size:80px;line-height:1;letter-spacing:-0.03em">Inquire</h1>
+<p style="margin:0;color:#5C5C5C;font-weight:400;font-size:18px;max-width:480px">Want to order or have a question about the vinegar? Send us an inquiry and we will reply by email or phone.</p>
 </div>
 </div>
 
@@ -37,27 +39,27 @@ a{color:#8A6511}a:hover{color:#111111}
 <div style="width:100%;max-width:1240px;margin:0 auto;padding:72px 40px 96px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:72px;align-items:flex-start">
 <!-- form -->
 <form id="inquiry-form" novalidate style="flex:1.4 1 460px;min-width:0;display:flex;flex-direction:column;gap:20px">
+<div id="form-status" role="alert" tabindex="-1" hidden style="background:#FBE9E7;color:#5C1A12;border-left:6px solid #B42318;padding:16px 18px;font-size:16px"></div>
+<p style="margin:0;color:#5C5C5C;font-size:15px">Fields marked <strong>(required)</strong> must be filled in. Everything else is optional.</p>
 <div style="display:flex;flex-wrap:wrap;gap:20px">
-<div style="flex:1 1 220px;display:flex;flex-direction:column;gap:6px"><label for="c-name" style="font-size:14px;font-weight:500">Name</label><input id="c-name" name="name" type="text" autocomplete="name" required style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
-<div style="flex:1 1 220px;display:flex;flex-direction:column;gap:6px"><label for="c-email" style="font-size:14px;font-weight:500">Email address</label><input id="c-email" name="email" type="email" autocomplete="email" required style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
+<div style="flex:1 1 220px;display:flex;flex-direction:column;gap:6px"><label for="c-name" style="font-size:16px;font-weight:500">Name <span style="color:#5C5C5C;font-weight:400">(required)</span></label><input id="c-name" name="name" type="text" autocomplete="name" required style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
+<div style="flex:1 1 220px;display:flex;flex-direction:column;gap:6px"><label for="c-email" style="font-size:16px;font-weight:500">Email address <span style="color:#5C5C5C;font-weight:400">(required)</span></label><input id="c-email" name="email" type="email" autocomplete="email" required style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
 </div>
-<div style="display:flex;flex-direction:column;gap:6px"><label for="c-phone" style="font-size:14px;font-weight:500">Phone <span style="color:#5C5C5C;font-weight:400">(optional)</span></label><input id="c-phone" name="phone" type="tel" placeholder="09XX XXX XXXX" style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
-<div style="display:flex;flex-direction:column;gap:6px"><label for="c-qty" style="font-size:14px;font-weight:500">Bottles you would like <span style="color:#5C5C5C;font-weight:400">(optional)</span></label><input id="c-qty" name="bottles" type="number" min="1" style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
-<div style="display:flex;flex-direction:column;gap:6px"><label for="c-msg" style="font-size:14px;font-weight:500">How can we help?</label><textarea id="c-msg" name="message" required rows="6" style="padding:14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%;resize:vertical"></textarea></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="c-phone" style="font-size:16px;font-weight:500">Phone <span style="color:#5C5C5C;font-weight:400">(optional)</span></label><input id="c-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="09XX XXX XXXX" style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="c-qty" style="font-size:16px;font-weight:500">Bottles you would like <span style="color:#5C5C5C;font-weight:400">(optional)</span></label><input id="c-qty" name="bottles" type="number" inputmode="numeric" min="1" style="height:52px;padding:0 14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%"></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="c-msg" style="font-size:16px;font-weight:500">How can we help? <span style="color:#5C5C5C;font-weight:400">(required)</span></label><textarea id="c-msg" name="message" required rows="6" style="padding:14px;border:1px solid #111111;font-size:16px;font-family:inherit;box-sizing:border-box;width:100%;resize:vertical"></textarea></div>
 <div id="turnstile"></div>
-<div id="form-status" role="alert" hidden style="background:#F6E3A8;color:#4A3A07;padding:12px 14px;font-size:14px"></div>
-<div style="font-size:13px;color:#5C5C5C">A quick spam check (Cloudflare Turnstile) runs when you press Send. You will only see it if it needs an answer.</div>
 <div><button type="submit" style="min-height:56px;padding:0 44px;background:#D4A62A;color:#111111;border:none;font-size:14px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;font-family:inherit;cursor:pointer">Send inquiry</button></div>
 </form>
-<div id="form-thanks" tabindex="-1" hidden style="flex:1.4 1 460px;min-width:0;background:#F3F1EE;padding:40px;box-sizing:border-box"><h2 style="margin:0 0 8px;font-family:'Inter',sans-serif;font-weight:600;font-size:32px">Thank you.</h2><p style="margin:0;color:#5C5C5C">We got your inquiry and will reply by email soon.</p></div>
+<div id="form-thanks" tabindex="-1" hidden style="flex:1.4 1 460px;min-width:0;background:#F3F1EE;padding:40px;box-sizing:border-box"><h2 style="margin:0 0 12px;font-family:'Inter',sans-serif;font-weight:600;font-size:32px">Thank you.</h2><p style="margin:0;color:#5C5C5C;font-size:18px">We got your inquiry. We will reply by email, or call you if you left a phone number, as soon as we can.</p></div>
 <!-- info -->
 <div style="flex:1 1 320px;min-width:0;display:flex;flex-direction:column">
-<div style="font-size:13px;letter-spacing:0.2em;text-transform:uppercase;color:#8A6511;font-weight:500;padding-bottom:16px;border-bottom:1px solid #111111">Reach us</div>
-<div style="display:flex;flex-direction:column;padding:18px 0;border-bottom:1px solid #E2E0DC"><div style="font-size:13px;color:#5C5C5C">Email</div><div>[EMAIL ADDRESS]</div></div>
-<div style="display:flex;flex-direction:column;padding:18px 0;border-bottom:1px solid #E2E0DC"><div style="font-size:13px;color:#5C5C5C">Phone</div><div>[PHONE NUMBER]</div></div>
-<div style="display:flex;flex-direction:column;padding:18px 0;border-bottom:1px solid #E2E0DC"><div style="font-size:13px;color:#5C5C5C">Business address</div><div>[BUSINESS ADDRESS]</div></div>
-<div style="display:flex;flex-direction:column;padding:18px 0;border-bottom:1px solid #E2E0DC"><div style="font-size:13px;color:#5C5C5C">Social media</div><div style="display:flex;gap:20px;flex-wrap:wrap"><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">TikTok</a></div></div>
-<div style="margin-top:24px;min-height:220px;background:repeating-linear-gradient(135deg,#E8E5E0 0 12px,#EEEBE6 12px 24px);display:flex;align-items:flex-end;padding:16px;box-sizing:border-box;font-size:13px;color:#5C5C5C">Map: business location</div>
+<div style="font-size:14px;letter-spacing:0.2em;text-transform:uppercase;color:#8A6511;font-weight:500;padding-bottom:16px;border-bottom:1px solid #111111">Reach us</div>
+<div style="display:flex;flex-direction:column;padding:18px 0;border-bottom:1px solid #E2E0DC"><div style="font-size:14px;color:#5C5C5C">Email</div><div>[EMAIL ADDRESS]</div></div>
+<div style="display:flex;flex-direction:column;padding:18px 0;border-bottom:1px solid #E2E0DC"><div style="font-size:14px;color:#5C5C5C">Phone</div><div>[PHONE NUMBER]</div></div>
+<div style="display:flex;flex-direction:column;padding:18px 0;border-bottom:1px solid #E2E0DC"><div style="font-size:14px;color:#5C5C5C">Business address</div><div>[BUSINESS ADDRESS]</div></div>
+<div style="display:flex;flex-direction:column;padding:18px 0;border-bottom:1px solid #E2E0DC"><div style="font-size:14px;color:#5C5C5C">Social media</div><div style="display:flex;gap:20px;flex-wrap:wrap"><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">TikTok</a></div></div>
+<div style="margin-top:24px;min-height:220px;background:repeating-linear-gradient(135deg,#E8E5E0 0 12px,#EEEBE6 12px 24px);display:flex;align-items:flex-end;padding:16px;box-sizing:border-box;font-size:14px;color:#5C5C5C">Map: business location</div>
 </div>
 </div>
 
@@ -70,7 +72,7 @@ a{color:#8A6511}a:hover{color:#111111}
 <div style="flex:1 1 200px;min-width:0;display:flex;flex-direction:column;gap:6px;font-size:14px;color:#5C5C5C"><div style="font-weight:600;margin-bottom:6px;color:#111111">Contact</div><div>[EMAIL ADDRESS]</div><div>[PHONE NUMBER]</div><div>[BUSINESS ADDRESS]</div></div>
 <div style="flex:1 1 160px;min-width:0;display:flex;flex-direction:column;gap:6px;font-size:14px"><div style="font-weight:600;margin-bottom:6px">Follow</div><a href="#" style="color:#5C5C5C">Facebook</a><a href="#" style="color:#5C5C5C">Instagram</a><a href="#" style="color:#5C5C5C">TikTok</a></div>
 </div>
-<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid #E2E0DC;padding-top:24px;font-size:13px;color:#5C5C5C"><div>© 2026 Your Brand. All rights reserved.</div><div style="display:flex;gap:20px"><a href="#" style="color:#5C5C5C">Privacy Policy</a><a href="#" style="color:#5C5C5C">Shipping &amp; Returns</a><a href="#" style="color:#5C5C5C">Terms</a></div></div>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid #E2E0DC;padding-top:24px;font-size:14px;color:#5C5C5C"><div>© 2026 Your Brand. All rights reserved.</div><div style="display:flex;gap:20px"><a href="#" style="color:#5C5C5C">Privacy Policy</a><a href="#" style="color:#5C5C5C">Shipping &amp; Returns</a><a href="#" style="color:#5C5C5C">Terms</a></div></div>
 </div>
 </div>
 

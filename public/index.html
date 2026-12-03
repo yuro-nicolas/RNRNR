@@ -9,27 +9,29 @@
 body{margin:0}
 a{color:#8A6511}a:hover{color:#111111}
 </style>
+<link rel="stylesheet" href="/css/base.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 <div style="display:flex;flex-direction:column;background:#FFFFFF;color:#111111;font-family:'Inter',sans-serif;font-weight:400;font-size:16px;line-height:1.65">
 
 <!-- 1 NAV -->
 <div style="width:100%;max-width:1240px;margin:0 auto;padding:28px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
 <div style="font-size:18px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase">Your Brand</div>
-<div style="display:flex;flex-wrap:wrap;gap:4px 32px;align-items:center;font-size:14px;letter-spacing:0.04em">
+<nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:4px 32px;align-items:center;font-size:14px;letter-spacing:0.04em">
 <a href="index.html" style="color:#111111;text-decoration:none;min-height:44px;display:inline-flex;align-items:center">Home</a>
 <a href="shop.html" style="color:#111111;text-decoration:none;min-height:44px;display:inline-flex;align-items:center">Shop</a>
 <a href="about.html" style="color:#111111;text-decoration:none;min-height:44px;display:inline-flex;align-items:center">Our Story</a>
 
 <a href="contact.html" style="color:#111111;text-decoration:none;min-height:44px;display:inline-flex;align-items:center">Inquire</a>
-</div>
+</nav>
 </div>
 
 <!-- 2 HERO -->
 <div style="background:#F3F1EE">
 <div style="width:100%;max-width:1240px;margin:0 auto;padding:0 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:stretch">
 <div style="flex:1 1 440px;min-width:0;padding:112px 48px 112px 0;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;gap:32px">
-<h1 style="margin:0;font-family:'Inter',sans-serif;font-weight:600;font-size:88px;line-height:1;letter-spacing:-0.03em">One vinegar.<br>Made well.</h1>
+<h1 id="main" tabindex="-1" style="margin:0;font-family:'Inter',sans-serif;font-weight:600;font-size:88px;line-height:1;letter-spacing:-0.03em">One vinegar.<br>Made well.</h1>
 <p style="margin:0;max-width:400px;color:#5C5C5C;font-size:18px;font-weight:400">Your short brand tagline goes here. A single sentence is enough.</p>
 <div style="display:flex;flex-wrap:wrap;gap:12px">
 <a href="shop.html" style="display:inline-flex;align-items:center;min-height:52px;padding:0 36px;background:#D4A62A;color:#111111;text-decoration:none;font-size:14px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase">Shop Now</a>
@@ -46,7 +48,7 @@ a{color:#8A6511}a:hover{color:#111111}
 <div style="width:100%;max-width:1240px;margin:0 auto;padding:120px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:64px;align-items:center">
 <div style="flex:1 1 380px;min-width:0;aspect-ratio:1/1;max-height:560px;background:#F3F1EE;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 120 300" width="110" height="275" role="img" aria-label="Vinegar bottle illustration"><rect x="46" y="4" width="28" height="30" rx="3" fill="#111111"/><path d="M48 34h24v40c0 14 28 26 28 56v150c0 10-8 16-16 16H36c-8 0-16-6-16-16V130c0-30 28-42 28-56z" fill="#D9C9A8"/><rect x="28" y="150" width="64" height="96" rx="2" fill="#FFFFFF"/><rect x="38" y="166" width="44" height="2" fill="#111111"/><rect x="44" y="176" width="32" height="3" fill="#D4A62A"/></svg></div>
 <div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:20px">
-<div style="font-size:13px;letter-spacing:0.2em;text-transform:uppercase;color:#8A6511;font-weight:500">Featured</div>
+<div style="font-size:14px;letter-spacing:0.2em;text-transform:uppercase;color:#8A6511;font-weight:500">Featured</div>
 <h2 style="margin:0;font-family:'Inter',sans-serif;font-weight:600;font-size:56px;line-height:1.05" data-product="name">Signature Vinegar</h2>
 <p style="margin:0;color:#5C5C5C;font-weight:400;max-width:420px" data-product="description">Short product description. Tasting notes and best uses go here.</p>
 <div style="display:flex;flex-direction:column;border-top:1px solid #E2E0DC;font-size:15px"><div style="display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #E2E0DC"><span style="color:#5C5C5C">Size</span><span data-product="size">[SIZE]</span></div><div style="display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #E2E0DC"><span style="color:#5C5C5C">Availability</span><span data-product="stock">In stock</span></div><div style="display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #E2E0DC"><span style="color:#5C5C5C">Price</span><span style="font-size:20px">₱ <span data-product="price">[PRICE]</span></span></div></div>
@@ -58,12 +60,12 @@ a{color:#8A6511}a:hover{color:#111111}
 <div id="story" style="background:#F3F1EE">
 <div style="width:100%;max-width:1240px;margin:0 auto;padding:120px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:64px;align-items:center">
 <div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:24px">
-<div style="font-size:13px;letter-spacing:0.2em;text-transform:uppercase;color:#8A6511;font-weight:500">About the brand</div>
+<div style="font-size:14px;letter-spacing:0.2em;text-transform:uppercase;color:#8A6511;font-weight:500">About the brand</div>
 <h2 style="margin:0;font-family:'Inter',sans-serif;font-weight:600;font-size:52px;line-height:1.08">Simple ingredients. Unhurried process.</h2>
 <p style="margin:0;color:#5C5C5C;font-weight:400">A short introduction to your vinegar business: who makes it and why it matters to you.</p>
 <div><a href="about.html" style="display:inline-flex;align-items:center;min-height:48px;color:#111111;text-decoration:none;font-size:14px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;border-bottom:1px solid #111111">Discover Our Story</a></div>
 </div>
-<div style="flex:1 1 380px;min-width:0;min-height:440px;background:repeating-linear-gradient(135deg,#E8E5E0 0 12px,#EEEBE6 12px 24px);display:flex;align-items:flex-end;padding:20px;box-sizing:border-box;font-size:13px;color:#5C5C5C">Photo: the production process</div>
+<div style="flex:1 1 380px;min-width:0;min-height:440px;background:repeating-linear-gradient(135deg,#E8E5E0 0 12px,#EEEBE6 12px 24px);display:flex;align-items:flex-end;padding:20px;box-sizing:border-box;font-size:14px;color:#5C5C5C">Photo: the production process</div>
 </div>
 </div>
 
@@ -73,25 +75,25 @@ a{color:#8A6511}a:hover{color:#111111}
 <div style="display:flex;flex-wrap:wrap;gap:40px">
 
 <div style="flex:1 1 220px;min-width:0;border-top:1px solid #111111;padding-top:20px;display:flex;flex-direction:column;gap:10px">
-<div style="font-size:13px;letter-spacing:0.16em;color:#8A6511;font-weight:500">01</div>
+<div style="font-size:14px;letter-spacing:0.16em;color:#8A6511;font-weight:500">01</div>
 <div style="font-size:20px;font-weight:500">Quality ingredients</div>
 <div style="color:#5C5C5C;font-weight:400">Simple and carefully sourced.</div>
 </div>
 
 <div style="flex:1 1 220px;min-width:0;border-top:1px solid #111111;padding-top:20px;display:flex;flex-direction:column;gap:10px">
-<div style="font-size:13px;letter-spacing:0.16em;color:#8A6511;font-weight:500">02</div>
+<div style="font-size:14px;letter-spacing:0.16em;color:#8A6511;font-weight:500">02</div>
 <div style="font-size:20px;font-weight:500">Traditional fermentation</div>
 <div style="color:#5C5C5C;font-weight:400">Time-honored methods, given time.</div>
 </div>
 
 <div style="flex:1 1 220px;min-width:0;border-top:1px solid #111111;padding-top:20px;display:flex;flex-direction:column;gap:10px">
-<div style="font-size:13px;letter-spacing:0.16em;color:#8A6511;font-weight:500">03</div>
+<div style="font-size:14px;letter-spacing:0.16em;color:#8A6511;font-weight:500">03</div>
 <div style="font-size:20px;font-weight:500">Carefully crafted</div>
 <div style="color:#5C5C5C;font-weight:400">Small batches, checked by hand.</div>
 </div>
 
 <div style="flex:1 1 220px;min-width:0;border-top:1px solid #111111;padding-top:20px;display:flex;flex-direction:column;gap:10px">
-<div style="font-size:13px;letter-spacing:0.16em;color:#8A6511;font-weight:500">04</div>
+<div style="font-size:14px;letter-spacing:0.16em;color:#8A6511;font-weight:500">04</div>
 <div style="font-size:20px;font-weight:500">Distinctive flavor</div>
 <div style="color:#5C5C5C;font-weight:400">Bright, balanced acidity.</div>
 </div>
@@ -108,19 +110,19 @@ a{color:#8A6511}a:hover{color:#111111}
 <div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:16px">
 <div role="img" aria-label="5 out of 5 stars" style="color:#A87B0A;letter-spacing:0.2em;font-size:18px">★★★★★</div>
 <div style="font-family:'Inter',sans-serif;font-size:28px;line-height:1.25">Customer review goes here: a short line about the taste.</div>
-<div style="font-size:13px;letter-spacing:0.14em;text-transform:uppercase;color:#5C5C5C">[Customer name]</div>
+<div style="font-size:14px;letter-spacing:0.14em;text-transform:uppercase;color:#5C5C5C">[Customer name]</div>
 </div>
 
 <div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:16px">
 <div role="img" aria-label="5 out of 5 stars" style="color:#A87B0A;letter-spacing:0.2em;font-size:18px">★★★★★</div>
 <div style="font-family:'Inter',sans-serif;font-size:28px;line-height:1.25">Customer review goes here: a short line about how they use it.</div>
-<div style="font-size:13px;letter-spacing:0.14em;text-transform:uppercase;color:#5C5C5C">[Customer name]</div>
+<div style="font-size:14px;letter-spacing:0.14em;text-transform:uppercase;color:#5C5C5C">[Customer name]</div>
 </div>
 
 <div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:16px">
 <div role="img" aria-label="5 out of 5 stars" style="color:#A87B0A;letter-spacing:0.2em;font-size:18px">★★★★★</div>
 <div style="font-family:'Inter',sans-serif;font-size:28px;line-height:1.25">Customer review goes here: a short line about the quality.</div>
-<div style="font-size:13px;letter-spacing:0.14em;text-transform:uppercase;color:#5C5C5C">[Customer name]</div>
+<div style="font-size:14px;letter-spacing:0.14em;text-transform:uppercase;color:#5C5C5C">[Customer name]</div>
 </div>
 
 </div>
@@ -131,7 +133,7 @@ a{color:#8A6511}a:hover{color:#111111}
 <div style="width:100%;max-width:1240px;margin:0 auto;padding:112px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:48px;align-items:flex-end;justify-content:space-between">
 <div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:12px"><h2 style="margin:0;font-family:'Inter',sans-serif;font-weight:600;font-size:52px;line-height:1.05">Stay in the loop</h2><div style="color:#5C5C5C;font-weight:400">Promotions and new product announcements, occasionally.</div></div>
 <div style="flex:1 1 360px;min-width:0;display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end">
-<div style="flex:1 1 220px;display:flex;flex-direction:column;gap:6px"><label for="em4" style="font-size:13px;color:#5C5C5C;letter-spacing:0.08em;text-transform:uppercase">Email address</label><input id="em4" type="email" placeholder="you@example.com" style="height:52px;padding:0;border:none;border-bottom:1px solid #111111;font-size:17px;font-family:inherit;box-sizing:border-box;width:100%;background:transparent;outline-offset:4px"></div>
+<div style="flex:1 1 220px;display:flex;flex-direction:column;gap:6px"><label for="em4" style="font-size:14px;color:#5C5C5C;letter-spacing:0.08em;text-transform:uppercase">Email address</label><input id="em4" type="email" placeholder="you@example.com" style="height:52px;padding:0;border:none;border-bottom:1px solid #111111;font-size:17px;font-family:inherit;box-sizing:border-box;width:100%;background:transparent;outline-offset:4px"></div>
 <button type="button" style="height:52px;padding:0 32px;background:#D4A62A;color:#111111;border:none;font-size:14px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;font-family:inherit;cursor:pointer">Subscribe</button>
 </div>
 </div>
@@ -145,7 +147,7 @@ a{color:#8A6511}a:hover{color:#111111}
 <div style="flex:1 1 200px;min-width:0;display:flex;flex-direction:column;gap:6px;font-size:14px;color:#5C5C5C"><div style="font-weight:600;margin-bottom:6px;color:#111111">Contact</div><div>[EMAIL ADDRESS]</div><div>[PHONE NUMBER]</div><div>[BUSINESS ADDRESS]</div></div>
 <div style="flex:1 1 160px;min-width:0;display:flex;flex-direction:column;gap:6px;font-size:14px"><div style="font-weight:600;margin-bottom:6px">Follow</div><a href="#" style="color:#5C5C5C">Facebook</a><a href="#" style="color:#5C5C5C">Instagram</a><a href="#" style="color:#5C5C5C">TikTok</a></div>
 </div>
-<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid #E2E0DC;padding-top:24px;font-size:13px;color:#5C5C5C"><div>© 2026 Your Brand. All rights reserved.</div><div style="display:flex;gap:20px"><a href="#" style="color:#5C5C5C">Privacy Policy</a><a href="#" style="color:#5C5C5C">Shipping &amp; Returns</a><a href="#" style="color:#5C5C5C">Terms</a></div></div>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid #E2E0DC;padding-top:24px;font-size:14px;color:#5C5C5C"><div>© 2026 Your Brand. All rights reserved.</div><div style="display:flex;gap:20px"><a href="#" style="color:#5C5C5C">Privacy Policy</a><a href="#" style="color:#5C5C5C">Shipping &amp; Returns</a><a href="#" style="color:#5C5C5C">Terms</a></div></div>
 </div>
 </div>
 
