@@ -2,7 +2,7 @@
 
 Plain HTML, no build step. Open `index.html` in a browser.
 
-- Storefront: index, shop, product, about, contact, faq, cart, checkout, confirmation
+
 - Admin screens: admin/login, admin/orders, admin/product, admin/messages (layout only, noindex)
 - Fonts: Inter + Instrument Serif via Google Fonts
 - Placeholders in [SQUARE BRACKETS] (brand, prices, contact details) are for you to fill in
