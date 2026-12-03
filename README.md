@@ -10,3 +10,14 @@ Plain HTML, no build step. Open `index.html` in a browser.
   admin login, orders/stock, payments) is in the "Vinegar Site: Feature Setup Guide" doc.
 - To build it for real, move each page into a React component (Vite + React Router) and
   replace the repeated blocks with data from your API.
+
+## Run on localhost (live reload)
+
+```
+npm install
+npm run dev
+```
+
+Opens http://localhost:3000 and reloads the page whenever a file changes.
+After `git pull`, the browser refreshes by itself.
+No Node? Run `python -m http.server 3000` and open http://localhost:3000 (no auto-reload).
