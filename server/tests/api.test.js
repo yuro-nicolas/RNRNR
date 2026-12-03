@@ -107,7 +107,7 @@ test("product: public read, admin update, validation", async () => {
 test("config and static pages are served", async () => {
   assert.equal((await call("/api/config")).status, 200);
   assert.equal((await fetch(base + "/")).status, 200);
-  assert.equal((await fetch(base + "/shop")).status, 200);
+  assert.equal((await fetch(base + "/product")).status, 200);
   assert.equal((await fetch(base + "/server/server.js")).status, 404);
   assert.equal((await fetch(base + "/.env")).status, 404);
 });

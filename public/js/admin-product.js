@@ -32,7 +32,7 @@
         inStock: f.inStock.checked,
       },
     });
-    status.textContent = saved.ok ? "Saved. The shop now shows these details." : (saved.data && saved.data.error) || "Could not save.";
+    status.textContent = saved.ok ? "Saved. The Product page now shows these details." : (saved.data && saved.data.error) || "Could not save.";
     status.hidden = false;
     if (saved.status === 401) location.replace("/admin/login.html?ended=1");
   });
